@@ -43,6 +43,9 @@ This creates `restaurants\pizza-house\` with:
 
 ## 2. Database (Supabase)
 
+> First time creating a Supabase project? The same steps with every click and SQL snippet are
+> in [supabase-from-zero.md](supabase-from-zero.md).
+
 1. Create the project (choose the region closest to Algeria / your users; set a database
    password and keep it safe). Wait until the database is ready.
 2. Open **SQL Editor → New query**, paste the whole of

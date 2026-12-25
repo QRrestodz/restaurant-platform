@@ -20,6 +20,7 @@ restaurant-platform/
 │   └── apply-brand.mjs        ← apply brand.json to a site (web + Android + desktop + seed + icons)
 └── docs/
     ├── architecture.md        ← how it works (data model, channels, apps, security)
+    ├── supabase-from-zero.md  ← create a new Supabase project + install the database from scratch
     ├── go-live.md             ← step-by-step launch checklist for a new restaurant
     ├── cloning.md             ← new-restaurant.ps1 + brand.json reference
     └── qr-codes.md            ← table QR codes, phone ordering, tablet binding
