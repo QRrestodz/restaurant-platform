@@ -1,0 +1,10 @@
+{
+  "adminUrl": "https://qrrestodz.github.io/smile-food-/admin/",
+  "width": 1280,
+  "height": 860,
+  "fullscreen": false,
+  "kiosk": false,
+  "autoLaunch": false,
+  "tray": true,
+  "closeToTray": false
+}

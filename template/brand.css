@@ -1,0 +1,26 @@
+/* My Restaurant - generated brand theme (from brand.json; do not edit by hand). */
+:root {
+  --b-primary: #8f1d2c;
+  --b-primary-dark: #64101c;
+  --b-primary-deep: #4b0b13;
+  --b-primary-soft: #a82435;
+  --b-accent: #f0b400;
+  --b-accent-light: #ffd23f;
+  --b-orange: #ee6f2d;
+  --b-orange-dark: #b8470c;
+  --b-cream: #fbf6ee;
+  --b-paper: #fffdf9;
+  --b-ink: #2a1a17;
+  --b-muted: #7a6860;
+  --b-line: #ead9c3;
+  /* shared dashboard tokens (admin.css declares the same names) */
+  --cr: var(--b-primary);
+  --cr2: var(--b-primary-dark);
+  --ye: var(--b-accent);
+  --or: var(--b-orange);
+  --bg: var(--b-cream);
+  --card: var(--b-paper);
+  --ink: var(--b-ink);
+  --mu: var(--b-muted);
+  --ln: var(--b-line);
+}

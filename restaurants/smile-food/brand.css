@@ -1,0 +1,26 @@
+/* Smile Food - generated brand theme (from brand.json; do not edit by hand). */
+:root {
+  --b-primary: #92101f;
+  --b-primary-dark: #6a0914;
+  --b-primary-deep: #4b0b13;
+  --b-primary-soft: #a82435;
+  --b-accent: #f5b800;
+  --b-accent-light: #ffd23f;
+  --b-orange: #ee6f2d;
+  --b-orange-dark: #b8470c;
+  --b-cream: #f7f1e6;
+  --b-paper: #fffdf9;
+  --b-ink: #2a1a17;
+  --b-muted: #7a6860;
+  --b-line: #ead9c3;
+  /* shared dashboard tokens (admin.css declares the same names) */
+  --cr: var(--b-primary);
+  --cr2: var(--b-primary-dark);
+  --ye: var(--b-accent);
+  --or: var(--b-orange);
+  --bg: var(--b-cream);
+  --card: var(--b-paper);
+  --ink: var(--b-ink);
+  --mu: var(--b-muted);
+  --ln: var(--b-line);
+}

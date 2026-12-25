@@ -1,0 +1,5 @@
+{
+  "versionCode": 12,
+  "versionName": "2.4.0",
+  "notes": "Rebuilt on the new restaurant platform: dine-in table orders, table QR codes and order number prefix. Installs over the previous Smile Food Admin app."
+}

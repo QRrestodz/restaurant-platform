@@ -1,0 +1,128 @@
+# My Restaurant Admin — Android app (APK)
+
+A tiny Android wrapper around the online admin dashboard (`https://example.com/admin/`)
+with **background new-order alerts**.
+
+**Download / install:** [`admin.apk`](admin.apk) — open it on the phone (allow “Install unknown
+apps” for the browser once). On the website it is linked as `MyRestaurantAdmin.apk`.
+Requires **Android 7.0+** and internet. Permissions: internet, notifications, vibration,
+foreground service, start at boot (no location, contacts, storage or camera).
+
+What the app adds on top of opening the site in a browser:
+
+- its own icon + launch screen (no address bar) — looks and feels like a native app
+- **New-order notifications even when the app is closed / swiped away** — the phone rings,
+  vibrates and shows a pop-up with the order number, total and Delivery / Pickup / Dine-in
+  (with the table number)
+- **Print** opens Android's print dialog (printer, receipt or *Save as PDF*, table QR sheets)
+- **WhatsApp** / Google Maps links open in the matching app
+- a friendly “No internet” page with a Try again button
+- **Update prompt:** on launch it checks `apps/admin-app/version.json`; when a newer version
+  is published it shows **Update available** → **Update now** opens the new APK download in the
+  browser (install over the old app, data kept) or **Later**
+- works with the phone's back button
+- the new-order chime is allowed to play without tapping first
+
+## Background new-order alerts
+
+- **Server side:** the database function `public.watch_orders(p_since)` returns the server
+  clock (`now_ms`) and only the orders created after `p_since` — just order number, total,
+  type, table number, currency and creation time (no customer details; last 24 h, max 30
+  rows). It is created by `supabase/install.sql` (and by the `supabase/dine-in.sql` migration
+  for an existing database). It is callable with the public (publishable) key.
+- **Phone side:** a foreground service (`OrderWatchService`) calls that function every
+  **3 seconds** over HTTPS (`WatchApi`, keep-alive connection reuse) with a partial wake
+  lock. It compares the result with a cursor + list of already-seen order numbers stored on
+  the phone, and for every new order posts a high-priority notification on the "New orders"
+  channel, which plays the phone's **normal notification sound and vibration** (no alarm
+  ringtone). The cursor uses the **server clock**, so a wrong phone clock cannot break it.
+  If the phone was offline or the service was stopped, missed orders from the last 24 h are
+  caught up as soon as it runs again.
+- The service shows a quiet permanent **“Order alerts are on — watching for new orders”**
+  notification (it switches to *connection problem* if the checks fail) with a **Test sound**
+  action. `BootReceiver` restarts the service after reboot / app update and a 15-minute
+  watchdog alarm revives it if the phone stopped it.
+
+**One-time setup:** run `supabase/install.sql` for a new restaurant (or
+`supabase/dine-in.sql` on a database created before table ordering was added). Without
+`watch_orders` the app shows that order alerts need the SQL file to be run. Re-running the
+SQL is safe.
+
+**On the phone:**
+
+1. Install the APK, open it once and log in with the restaurant's admin account.
+2. On Android 13+ tap **Allow** when asked about notifications. If notifications were denied
+   earlier, a dialog offers *Open settings*.
+3. If asked, tap **Allow background** for the system “run in the background” prompt, and on
+   Xiaomi / Huawei / Oppo / Vivo / Samsung tap **Autostart** and enable My Restaurant Admin.
+   A toast + test alert confirms background usage is allowed.
+4. The first launch posts one *“Order alerts are working”* test alert. To test anytime:
+   expand the ongoing **“Order alerts are on”** notification → **Test sound**, or tap
+   **Test alert** in the dashboard header (Android app only).
+5. For a test with the app closed: swipe the admin app away from recent apps, place an order
+   from the customer site or a table, and the phone should notify within ~3 seconds.
+
+Android cannot wake an app that was **force-stopped** from Settings → Force stop; avoid Force
+stop, and opening the app once re-arms everything. If sound is silent, check the phone's
+notification volume and that Do Not Disturb is not blocking notifications.
+
+> Inside the Android app the dashboard suppresses its own WebAudio chime and browser
+> notification, so there is no double sound — the native service is the single alert source.
+
+The dashboard itself is the same live page — login, orders, menu, settings, QR codes and
+languages (EN / FR / AR) all stay in sync with the website. Nothing is stored on the phone
+except the login session and the alert cursor (last checked server time + recent order
+numbers).
+
+> The APK is built from source in this folder — no analytics, no ads, no third-party libraries.
+
+## Rebuild
+
+Requirements: JDK 17+ (`JAVA_HOME`) and the Android SDK with `platforms;android-34` +
+`build-tools;35.0.0` (e.g. `$env:TEMP\android-build\sdk`).
+
+```powershell
+cd apps\admin-app
+pwsh -File build.ps1            # -> admin.apk
+```
+
+- `tools/make-icons.ps1` regenerates `res/mipmap-*/ic_launcher.png` from the app icon
+  (`tools/icon-source.png`).
+- Signing key: `..\..\signing\android.jks` (shared by the customer, admin and table apps —
+  **back it up**; updates must be signed with the same key). Alias `restaurant`, password
+  `Restaurant-Android-Key-2026`. The build script contains these defaults.
+- Bump `android:versionCode` / `android:versionName` in `AndroidManifest.xml` **and** the same
+  values in `version.json` (`notes` is shown in the update dialog) for each release. Installed
+  apps then prompt to update when `version.json` has a higher `versionCode`.
+
+## Files
+
+```
+admin-app/
+├── AndroidManifest.xml
+├── src/dz/restaurantplatform/admin/
+│   ├── MainActivity.java        WebView wrapper (print, external links, offline page, permission prompt)
+│   ├── OrderWatchService.java   foreground service: polls the order feed every 3 s + notifications
+│   ├── WatchApi.java            HTTPS call to the Supabase RPC public.watch_orders (plain HttpClient)
+│   ├── BootReceiver.java        restarts the watcher after reboot / app update + 15-min watchdog
+│   └── TestAlertReceiver.java   "Test sound" action on the ongoing notification
+├── res/mipmap-*/ic_launcher.png launcher icons
+├── res/drawable/ic_stat_order.xml notification icon
+├── tools/make-icons.ps1, icon-source.png icon generator
+├── version.json                 latest version for the in-app update prompt
+├── build.ps1                    build + sign (aapt2, javac, d8, zipalign, apksigner)
+└── admin.apk                    built app (served at /apps/admin-app/admin.apk)
+```
+
+The Supabase URL and publishable key are stored in `WatchApi.java` (and the site URL in
+`MainActivity.java`); `scripts/apply-brand.mjs` fills them in from `brand.json` — re-run it if
+the Supabase project changes. No third-party libraries, no Firebase, no WebSocket.
+
+## Updating the app
+
+1. Edit `MainActivity.java` (or just the website — most changes don't need a new APK).
+2. Increase `versionCode` / `versionName` in `AndroidManifest.xml` and `version.json` (update
+   `notes` too).
+3. `pwsh -File build.ps1` → upload the new `admin.apk` and `version.json` to the site.
+4. Phones show **Update available** when they next open the app; users install the new APK
+   over the old one (same signing key → update, data kept).

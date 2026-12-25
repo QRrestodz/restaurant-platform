@@ -1,0 +1,22 @@
+# dependencies / build output
+node_modules/
+dist/
+build/
+*.apk.idsig
+
+# signing keys & secrets (keep them backed up somewhere private, never in git)
+**/signing/
+*.jks
+*.keystore
+*.key
+.env
+
+# OS / editor junk
+Thumbs.db
+.DS_Store
+desktop.ini
+.idea/
+.vscode/
+
+# local preview data / logs
+*.log

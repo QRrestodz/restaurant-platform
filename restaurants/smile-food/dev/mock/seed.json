@@ -1,0 +1,2820 @@
+{
+ "labels": [
+  {
+   "key": "tom",
+   "name": {
+    "en": "Tomato sauce",
+    "fr": "Sauce tomate",
+    "ar": "صلصة الطماطم"
+   },
+   "position": 0
+  },
+  {
+   "key": "ched",
+   "name": {
+    "en": "cheddar",
+    "fr": "cheddar",
+    "ar": "شيدر"
+   },
+   "position": 1
+  },
+  {
+   "key": "ol",
+   "name": {
+    "en": "olive",
+    "fr": "olives",
+    "ar": "زيتون"
+   },
+   "position": 2
+  },
+  {
+   "key": "anch",
+   "name": {
+    "en": "anchovies",
+    "fr": "anchois",
+    "ar": "أنشوجة"
+   },
+   "position": 3
+  },
+  {
+   "key": "veg",
+   "name": {
+    "en": "vegetables",
+    "fr": "légumes",
+    "ar": "خضار"
+   },
+   "position": 4
+  },
+  {
+   "key": "mush",
+   "name": {
+    "en": "mushroom",
+    "fr": "champignons",
+    "ar": "فطر"
+   },
+   "position": 5
+  },
+  {
+   "key": "chk",
+   "name": {
+    "en": "chicken",
+    "fr": "poulet",
+    "ar": "دجاج"
+   },
+   "position": 6
+  },
+  {
+   "key": "smk",
+   "name": {
+    "en": "smoked chicken",
+    "fr": "poulet fumé",
+    "ar": "دجاج مدخّن"
+   },
+   "position": 7
+  },
+  {
+   "key": "mrg",
+   "name": {
+    "en": "merguez",
+    "fr": "merguez",
+    "ar": "نقانق المرقاز"
+   },
+   "position": 8
+  },
+  {
+   "key": "tuna",
+   "name": {
+    "en": "tuna",
+    "fr": "thon",
+    "ar": "تونة"
+   },
+   "position": 9
+  },
+  {
+   "key": "mince",
+   "name": {
+    "en": "minced meat",
+    "fr": "viande hachée",
+    "ar": "لحم مفروم"
+   },
+   "position": 10
+  },
+  {
+   "key": "egg",
+   "name": {
+    "en": "eggs",
+    "fr": "œufs",
+    "ar": "بيض"
+   },
+   "position": 11
+  },
+  {
+   "key": "m3",
+   "name": {
+    "en": "3 meats",
+    "fr": "3 viandes",
+    "ar": "ثلاثة أنواع من اللحوم"
+   },
+   "position": 12
+  },
+  {
+   "key": "c3",
+   "name": {
+    "en": "3 cheeses",
+    "fr": "3 fromages",
+    "ar": "ثلاثة أنواع من الجبن"
+   },
+   "position": 13
+  },
+  {
+   "key": "rice",
+   "name": {
+    "en": "rice",
+    "fr": "riz",
+    "ar": "أرز"
+   },
+   "position": 14
+  },
+  {
+   "key": "corn",
+   "name": {
+    "en": "corn",
+    "fr": "maïs",
+    "ar": "ذرة"
+   },
+   "position": 15
+  },
+  {
+   "key": "tmt",
+   "name": {
+    "en": "tomato",
+    "fr": "tomate",
+    "ar": "طماطم"
+   },
+   "position": 16
+  },
+  {
+   "key": "peas",
+   "name": {
+    "en": "peas",
+    "fr": "petits pois",
+    "ar": "بازلاء"
+   },
+   "position": 17
+  },
+  {
+   "key": "mayo",
+   "name": {
+    "en": "mayonnaise",
+    "fr": "mayonnaise",
+    "ar": "مايونيز"
+   },
+   "position": 18
+  },
+  {
+   "key": "fus",
+   "name": {
+    "en": "fusilli pasta",
+    "fr": "pâtes fusilli",
+    "ar": "معكرونة فوزيلي"
+   },
+   "position": 19
+  },
+  {
+   "key": "cher",
+   "name": {
+    "en": "cherry tomato",
+    "fr": "tomates cerises",
+    "ar": "طماطم كرزية"
+   },
+   "position": 20
+  },
+  {
+   "key": "gher",
+   "name": {
+    "en": "gherkins",
+    "fr": "cornichons",
+    "ar": "مخلل الخيار"
+   },
+   "position": 21
+  },
+  {
+   "key": "bol",
+   "name": {
+    "en": "black olives",
+    "fr": "olives noires",
+    "ar": "زيتون أسود"
+   },
+   "position": 22
+  },
+  {
+   "key": "ch",
+   "name": {
+    "en": "cheese",
+    "fr": "fromage",
+    "ar": "جبن"
+   },
+   "position": 23
+  },
+  {
+   "key": "rom",
+   "name": {
+    "en": "romaine lettuce",
+    "fr": "laitue romaine",
+    "ar": "خس روماني"
+   },
+   "position": 24
+  },
+  {
+   "key": "bread",
+   "name": {
+    "en": "bread",
+    "fr": "pain",
+    "ar": "خبز"
+   },
+   "position": 25
+  },
+  {
+   "key": "single",
+   "name": {
+    "en": "(single size)",
+    "fr": "(taille unique)",
+    "ar": "(مقاس واحد)"
+   },
+   "position": 26
+  },
+  {
+   "key": "meat",
+   "name": {
+    "en": "Meat",
+    "fr": "Viande",
+    "ar": "لحم"
+   },
+   "position": 27
+  },
+  {
+   "key": "ws",
+   "name": {
+    "en": "White sauce",
+    "fr": "Sauce blanche",
+    "ar": "صلصة بيضاء"
+   },
+   "position": 28
+  },
+  {
+   "key": "cheeses",
+   "name": {
+    "en": "Cheeses",
+    "fr": "Fromages",
+    "ar": "جبن"
+   },
+   "position": 29
+  },
+  {
+   "key": "cs",
+   "name": {
+    "en": "Cheeses (cheddar, rouge, gruyère)",
+    "fr": "Fromages (cheddar, rouge, gruyère)",
+    "ar": "جبن (شيدر، أحمر، غرويير)"
+   },
+   "position": 30
+  },
+  {
+   "key": "cso",
+   "name": {
+    "en": "Cheese sauce",
+    "fr": "Sauce fromagère",
+    "ar": "صلصة الجبن"
+   },
+   "position": 31
+  },
+  {
+   "key": "egs",
+   "name": {
+    "en": "Egg",
+    "fr": "Œuf",
+    "ar": "بيضة"
+   },
+   "position": 32
+  },
+  {
+   "key": "gr",
+   "name": {
+    "en": "Gratinée",
+    "fr": "Gratinée",
+    "ar": "تغطية بالجبن المذوّب"
+   },
+   "position": 33
+  },
+  {
+   "key": "red",
+   "name": {
+    "en": "Red cheese",
+    "fr": "Fromage rouge",
+    "ar": "جبن أحمر"
+   },
+   "position": 34
+  },
+  {
+   "key": "gru",
+   "name": {
+    "en": "Gruyère cheese",
+    "fr": "Gruyère",
+    "ar": "جبن غرويير"
+   },
+   "position": 35
+  },
+  {
+   "key": "cam",
+   "name": {
+    "en": "Camembert cheese",
+    "fr": "Camembert",
+    "ar": "جبن كامومبير"
+   },
+   "position": 36
+  },
+  {
+   "key": "sal",
+   "name": {
+    "en": "Salad",
+    "fr": "Salade",
+    "ar": "سلطة"
+   },
+   "position": 37
+  },
+  {
+   "key": "fr",
+   "name": {
+    "en": "Fries",
+    "fr": "Frites",
+    "ar": "بطاطا مقلية"
+   },
+   "position": 38
+  },
+  {
+   "key": "ri",
+   "name": {
+    "en": "Rice",
+    "fr": "Riz",
+    "ar": "أرز"
+   },
+   "position": 39
+  },
+  {
+   "key": "mi",
+   "name": {
+    "en": "Minced meat",
+    "fr": "Viande hachée",
+    "ar": "لحم مفروم"
+   },
+   "position": 40
+  }
+ ],
+ "categories": [
+  {
+   "id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "position": 0,
+   "emoji": "🍕",
+   "name": {
+    "en": "Pizza",
+    "fr": "Pizza",
+    "ar": "بيتزا"
+   },
+   "note": {
+    "en": "Sizes: M / L / XL. Margherita, Napolitaine and Végétarienne come in a single size.",
+    "fr": "Tailles : M / L / XL. La Margherita, la Napolitaine et la Végétarienne existent en une seule taille.",
+    "ar": "المقاسات: M / L / XL. تتوفر مارغريتا ونابوليتانا والنباتية بمقاس واحد."
+   },
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "position": 1,
+   "emoji": "🍔",
+   "name": {
+    "en": "Burgers",
+    "fr": "Burgers",
+    "ar": "برغر"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "position": 2,
+   "emoji": "🥪",
+   "name": {
+    "en": "Sandwiches",
+    "fr": "Sandwichs",
+    "ar": "ساندويتشات"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "position": 3,
+   "emoji": "🌯",
+   "name": {
+    "en": "Tacos",
+    "fr": "Tacos",
+    "ar": "تاكوس"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "position": 4,
+   "emoji": "🥟",
+   "name": {
+    "en": "Soufflet",
+    "fr": "Soufflet",
+    "ar": "سوفليه"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "position": 5,
+   "emoji": "🍗",
+   "name": {
+    "en": "Chicken dishes",
+    "fr": "Plats à base de poulet",
+    "ar": "أطباق الدجاج"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "5058513f-9da7-4035-8a49-69ec706faa89",
+   "position": 6,
+   "emoji": "🥩",
+   "name": {
+    "en": "Meat dishes",
+    "fr": "Plats à base de viande",
+    "ar": "أطباق اللحوم"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "eb157e10-cf8b-42d1-8abd-18bf5107d15a",
+   "position": 7,
+   "emoji": "🍝",
+   "name": {
+    "en": "Pastas",
+    "fr": "Pâtes",
+    "ar": "المعكرونة"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "014f66ea-ea49-4e05-8e0d-7ceab40cb287",
+   "position": 8,
+   "emoji": "🧀",
+   "name": {
+    "en": "Gratin",
+    "fr": "Gratins",
+    "ar": "غراتان"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": true
+  },
+  {
+   "id": "c9adf017-cea1-4c9d-8a60-f31c03e43d66",
+   "position": 9,
+   "emoji": "🍲",
+   "name": {
+    "en": "Hot starters",
+    "fr": "Entrées chaudes",
+    "ar": "مقبلات ساخنة"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "af2fe77f-f9a7-4883-86f3-9ac2df999dee",
+   "position": 10,
+   "emoji": "🥗",
+   "name": {
+    "en": "Cold starters",
+    "fr": "Entrées froides",
+    "ar": "مقبلات باردة"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "position": 11,
+   "emoji": "🍰",
+   "name": {
+    "en": "Desserts",
+    "fr": "Desserts",
+    "ar": "الحلويات"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "78397b26-856f-4142-8a70-b9bce0e40f17",
+   "position": 12,
+   "emoji": "🧃",
+   "name": {
+    "en": "Juices",
+    "fr": "Jus",
+    "ar": "العصائر"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  },
+  {
+   "id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "position": 13,
+   "emoji": "🥤",
+   "name": {
+    "en": "Drinks",
+    "fr": "Boissons",
+    "ar": "المشروبات"
+   },
+   "note": null,
+   "is_visible": true,
+   "sides_label": false
+  }
+ ],
+ "menu_groups": [
+  {
+   "id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "position": 0,
+   "title": null,
+   "columns": [
+    "M",
+    "L",
+    "XL"
+   ]
+  },
+  {
+   "id": "8410592e-5cd2-4f55-897c-0c427bbb1843",
+   "category_id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "0e1fad20-f004-4153-897b-2cf20d232940",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "cd0fe84b-e43b-4b2d-840d-7ade17079fc5",
+   "category_id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "position": 0,
+   "title": null,
+   "columns": [
+    "M",
+    "L",
+    "XL"
+   ]
+  },
+  {
+   "id": "4c3a00c4-f886-4571-8d19-900d359538e9",
+   "category_id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "fbf86e1a-3028-4b2c-8682-4db21586ba37",
+   "category_id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "123d7e23-c89d-4a91-85af-3253ef4d4d3e",
+   "category_id": "5058513f-9da7-4035-8a49-69ec706faa89",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "4729c3b4-f247-44ad-854e-7d48a591886e",
+   "category_id": "eb157e10-cf8b-42d1-8abd-18bf5107d15a",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "0d034a8f-056d-47d1-8d8b-6dae2eb71c0c",
+   "category_id": "014f66ea-ea49-4e05-8e0d-7ceab40cb287",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "71324034-421e-4430-8894-dc33e14c044d",
+   "category_id": "c9adf017-cea1-4c9d-8a60-f31c03e43d66",
+   "position": 0,
+   "title": {
+    "en": "Soup",
+    "fr": "Soupes",
+    "ar": "الشوربات"
+   },
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "f784b27e-b19b-407a-83d1-ba9d3fee1c83",
+   "category_id": "c9adf017-cea1-4c9d-8a60-f31c03e43d66",
+   "position": 1,
+   "title": {
+    "en": "Bourak (2 pieces)",
+    "fr": "Bourak (2 pièces)",
+    "ar": "بوراك (قطعتان)"
+   },
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "8130aae0-56c7-40ea-80e1-f1f573b79b28",
+   "category_id": "af2fe77f-f9a7-4883-86f3-9ac2df999dee",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "d931ecfd-b562-4ae1-8818-2b932e413c9a",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "c7eea21c-aba9-49c0-8b0f-b511e392fa75",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "position": 1,
+   "title": {
+    "en": "Crêpes",
+    "fr": "Crêpes",
+    "ar": "الكريب"
+   },
+   "columns": [
+    "Mordjane",
+    "Nutella"
+   ]
+  },
+  {
+   "id": "9763fa46-b038-4957-8fae-3ef57d1f9a09",
+   "category_id": "78397b26-856f-4142-8a70-b9bce0e40f17",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  },
+  {
+   "id": "5ef6c217-6197-4aa6-8fa7-8202cf150b36",
+   "category_id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "position": 0,
+   "title": null,
+   "columns": [
+    ""
+   ]
+  }
+ ],
+ "menu_items": [
+  {
+   "id": "ef5d38cc-b56d-40a7-8c73-9f25d4d929ea",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 0,
+   "name": {
+    "en": "Margherita",
+    "fr": "Margherita",
+    "ar": "Margherita"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol"
+   ],
+   "prices": [
+    300
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "6a39b1b2-0e3a-4049-8aec-4fe3ba33a9fb",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 1,
+   "name": {
+    "en": "Napolitaine",
+    "fr": "Napolitaine",
+    "ar": "Napolitaine"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol",
+    "anch"
+   ],
+   "prices": [
+    350
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "e3499ba7-a47f-4beb-8710-1f9fde33115c",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 2,
+   "name": {
+    "en": "Végétarienne",
+    "fr": "Végétarienne",
+    "ar": "Végétarienne"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol",
+    "veg",
+    "mush"
+   ],
+   "prices": [
+    400
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "dfed2265-3128-4eae-8ef3-7212fa57a091",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 3,
+   "name": {
+    "en": "Poulet",
+    "fr": "Poulet",
+    "ar": "Poulet"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol",
+    "chk"
+   ],
+   "prices": [
+    500,
+    900,
+    1500
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "2d4ac78d-04eb-4ad2-8848-a104cdf4906e",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 4,
+   "name": {
+    "en": "Poulet Fumé",
+    "fr": "Poulet Fumé",
+    "ar": "Poulet Fumé"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol",
+    "smk"
+   ],
+   "prices": [
+    550,
+    1000,
+    1650
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "1b40c840-32a5-410c-80bb-17cd0b6574f3",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 5,
+   "name": {
+    "en": "Poulet Marine",
+    "fr": "Poulet Marine",
+    "ar": "Poulet Marine"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol",
+    "chk"
+   ],
+   "prices": [
+    550,
+    1000,
+    1650
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "b0c41164-d588-4cce-8666-750229b2ad3e",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 6,
+   "name": {
+    "en": "Constantina",
+    "fr": "Constantina",
+    "ar": "Constantina"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol",
+    "mrg"
+   ],
+   "prices": [
+    550,
+    1000,
+    1650
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "5fe31824-6d7a-4010-86f5-73a810e8047e",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 7,
+   "name": {
+    "en": "Thon",
+    "fr": "Thon",
+    "ar": "Thon"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol",
+    "tuna"
+   ],
+   "prices": [
+    600,
+    1100,
+    1800
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "85be0164-110d-4de4-8e38-47e985882dfd",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 8,
+   "name": {
+    "en": "Calzon",
+    "fr": "Calzon",
+    "ar": "Calzon"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol",
+    "mince",
+    "egg"
+   ],
+   "prices": [
+    650,
+    1200,
+    1950
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "a7b4bd71-079c-4d0b-8b6c-096b4bb550c6",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 9,
+   "name": {
+    "en": "3 Saisons",
+    "fr": "3 Saisons",
+    "ar": "3 Saisons"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol",
+    "m3"
+   ],
+   "prices": [
+    700,
+    1300,
+    2100
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "bf74d680-f68e-4571-8180-7c931ce19033",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 10,
+   "name": {
+    "en": "3 Fromages",
+    "fr": "3 Fromages",
+    "ar": "3 Fromages"
+   },
+   "ingredients": [
+    "tom",
+    "ol",
+    "c3"
+   ],
+   "prices": [
+    750,
+    1400,
+    1250
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "16c32ee5-f697-4ee4-8145-23820d93619d",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "group_id": "847dc3ac-0fca-4089-8dd7-1f798a1c017d",
+   "position": 11,
+   "name": {
+    "en": "4 Saisons",
+    "fr": "4 Saisons",
+    "ar": "4 Saisons"
+   },
+   "ingredients": [
+    "tom",
+    "ched",
+    "ol",
+    "chk",
+    "mince",
+    "tuna",
+    "mrg"
+   ],
+   "prices": [
+    800,
+    1500,
+    2400
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "3229f3aa-38cb-4bc0-8d42-236097900c78",
+   "category_id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "group_id": "8410592e-5cd2-4f55-897c-0c427bbb1843",
+   "position": 0,
+   "name": {
+    "en": "Burger Poulet Haché",
+    "fr": "Burger Poulet Haché",
+    "ar": "Burger Poulet Haché"
+   },
+   "ingredients": [],
+   "prices": [
+    200
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "9fdcffb4-3d2a-4048-82bd-fa9c967dce2e",
+   "category_id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "group_id": "8410592e-5cd2-4f55-897c-0c427bbb1843",
+   "position": 1,
+   "name": {
+    "en": "Burger Poulet Pané",
+    "fr": "Burger Poulet Pané",
+    "ar": "Burger Poulet Pané"
+   },
+   "ingredients": [],
+   "prices": [
+    250
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "dc543608-535a-4adc-881b-b40383390ee8",
+   "category_id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "group_id": "8410592e-5cd2-4f55-897c-0c427bbb1843",
+   "position": 2,
+   "name": {
+    "en": "Burger Viande Hachée",
+    "fr": "Burger Viande Hachée",
+    "ar": "Burger Viande Hachée"
+   },
+   "ingredients": [],
+   "prices": [
+    250
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "321216de-f986-4b86-8f3e-5125ce60946c",
+   "category_id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "group_id": "8410592e-5cd2-4f55-897c-0c427bbb1843",
+   "position": 3,
+   "name": {
+    "en": "Big Mac",
+    "fr": "Big Mac",
+    "ar": "Big Mac"
+   },
+   "ingredients": [],
+   "prices": [
+    500
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "7f25f577-13bd-4a4f-8a8c-9ea19431470e",
+   "category_id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "group_id": "8410592e-5cd2-4f55-897c-0c427bbb1843",
+   "position": 4,
+   "name": {
+    "en": "Burger Smile",
+    "fr": "Burger Smile",
+    "ar": "Burger Smile"
+   },
+   "ingredients": [],
+   "prices": [
+    500
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "e1ad68bd-f75e-4706-872b-76e24c6c2244",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "group_id": "0e1fad20-f004-4153-897b-2cf20d232940",
+   "position": 0,
+   "name": {
+    "en": "Chawarma",
+    "fr": "Chawarma",
+    "ar": "Chawarma"
+   },
+   "ingredients": [],
+   "prices": [
+    300
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "76ad1928-22f6-463f-8b25-0f5484747808",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "group_id": "0e1fad20-f004-4153-897b-2cf20d232940",
+   "position": 1,
+   "name": {
+    "en": "Poulet Mariné",
+    "fr": "Poulet Mariné",
+    "ar": "Poulet Mariné"
+   },
+   "ingredients": [],
+   "prices": [
+    300
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "522581c9-b163-4ea4-830c-dd3b613b7184",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "group_id": "0e1fad20-f004-4153-897b-2cf20d232940",
+   "position": 2,
+   "name": {
+    "en": "Poulet Haché",
+    "fr": "Poulet Haché",
+    "ar": "Poulet Haché"
+   },
+   "ingredients": [],
+   "prices": [
+    300
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "b59c046e-1289-455d-84a7-ac99fd9c510a",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "group_id": "0e1fad20-f004-4153-897b-2cf20d232940",
+   "position": 3,
+   "name": {
+    "en": "Kebab Poulet",
+    "fr": "Kebab Poulet",
+    "ar": "Kebab Poulet"
+   },
+   "ingredients": [],
+   "prices": [
+    300
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "c75077a8-948a-4d54-8ed2-8a75084cc86e",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "group_id": "0e1fad20-f004-4153-897b-2cf20d232940",
+   "position": 4,
+   "name": {
+    "en": "Merguez",
+    "fr": "Merguez",
+    "ar": "Merguez"
+   },
+   "ingredients": [],
+   "prices": [
+    300
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "38f592a5-3ec4-4569-8c93-e1901fb660df",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "group_id": "0e1fad20-f004-4153-897b-2cf20d232940",
+   "position": 5,
+   "name": {
+    "en": "Sandwich Abats",
+    "fr": "Sandwich Abats",
+    "ar": "Sandwich Abats"
+   },
+   "ingredients": [],
+   "prices": [
+    350
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "cd6cb326-6eea-41ec-8e63-daeb32567aad",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "group_id": "0e1fad20-f004-4153-897b-2cf20d232940",
+   "position": 6,
+   "name": {
+    "en": "Kebab Viande",
+    "fr": "Kebab Viande",
+    "ar": "Kebab Viande"
+   },
+   "ingredients": [],
+   "prices": [
+    300
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "dec285fc-f962-4e68-8a26-0dd270da80cf",
+   "category_id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "group_id": "cd0fe84b-e43b-4b2d-840d-7ade17079fc5",
+   "position": 0,
+   "name": {
+    "en": "Tacos Chawarma",
+    "fr": "Tacos Chawarma",
+    "ar": "Tacos Chawarma"
+   },
+   "ingredients": [],
+   "prices": [
+    400,
+    600,
+    850
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "46210955-8253-4a38-8f76-9919fbb55a64",
+   "category_id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "group_id": "cd0fe84b-e43b-4b2d-840d-7ade17079fc5",
+   "position": 1,
+   "name": {
+    "en": "Tacos Poulet Haché",
+    "fr": "Tacos Poulet Haché",
+    "ar": "Tacos Poulet Haché"
+   },
+   "ingredients": [],
+   "prices": [
+    400,
+    600,
+    850
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "53882719-2cd8-48ff-8130-92f566314be1",
+   "category_id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "group_id": "cd0fe84b-e43b-4b2d-840d-7ade17079fc5",
+   "position": 2,
+   "name": {
+    "en": "Tacos aux Abats",
+    "fr": "Tacos aux Abats",
+    "ar": "Tacos aux Abats"
+   },
+   "ingredients": [],
+   "prices": [
+    400,
+    600,
+    850
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "613fbd7a-392f-4698-8a63-c2911e41e02b",
+   "category_id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "group_id": "cd0fe84b-e43b-4b2d-840d-7ade17079fc5",
+   "position": 3,
+   "name": {
+    "en": "Tacos Viande Hachée",
+    "fr": "Tacos Viande Hachée",
+    "ar": "Tacos Viande Hachée"
+   },
+   "ingredients": [],
+   "prices": [
+    450,
+    650,
+    950
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "aab9b091-0065-4378-8894-48718979f6dd",
+   "category_id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "group_id": "cd0fe84b-e43b-4b2d-840d-7ade17079fc5",
+   "position": 4,
+   "name": {
+    "en": "Tacos Mixte",
+    "fr": "Tacos Mixte",
+    "ar": "Tacos Mixte"
+   },
+   "ingredients": [],
+   "prices": [
+    450,
+    650,
+    950
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "49dae816-71d7-4e1b-84dd-1a4fba3398bf",
+   "category_id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "group_id": "cd0fe84b-e43b-4b2d-840d-7ade17079fc5",
+   "position": 5,
+   "name": {
+    "en": "Tacos Smile",
+    "fr": "Tacos Smile",
+    "ar": "Tacos Smile"
+   },
+   "ingredients": [
+    "single"
+   ],
+   "prices": [
+    600
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "42a1f742-9fe9-4646-844e-92e20bad6e68",
+   "category_id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "group_id": "4c3a00c4-f886-4571-8d19-900d359538e9",
+   "position": 0,
+   "name": {
+    "en": "Soufflet Poulet",
+    "fr": "Soufflet Poulet",
+    "ar": "Soufflet Poulet"
+   },
+   "ingredients": [],
+   "prices": [
+    400
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "8aab323f-d4c9-4b6a-8dc6-cad598decd36",
+   "category_id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "group_id": "4c3a00c4-f886-4571-8d19-900d359538e9",
+   "position": 1,
+   "name": {
+    "en": "Soufflet Thon",
+    "fr": "Soufflet Thon",
+    "ar": "Soufflet Thon"
+   },
+   "ingredients": [],
+   "prices": [
+    450
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "a9278d84-c665-4355-8d90-3b0488227014",
+   "category_id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "group_id": "4c3a00c4-f886-4571-8d19-900d359538e9",
+   "position": 2,
+   "name": {
+    "en": "Soufflet Viande Hachée",
+    "fr": "Soufflet Viande Hachée",
+    "ar": "Soufflet Viande Hachée"
+   },
+   "ingredients": [],
+   "prices": [
+    450
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "f0f14b94-49e8-4319-8c28-ffa458b6ca5d",
+   "category_id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "group_id": "4c3a00c4-f886-4571-8d19-900d359538e9",
+   "position": 3,
+   "name": {
+    "en": "Soufflet Merguez",
+    "fr": "Soufflet Merguez",
+    "ar": "Soufflet Merguez"
+   },
+   "ingredients": [],
+   "prices": [
+    450
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "93d0d18b-6268-44cc-8760-9a503f15d112",
+   "category_id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "group_id": "4c3a00c4-f886-4571-8d19-900d359538e9",
+   "position": 4,
+   "name": {
+    "en": "Soufflet Mixte",
+    "fr": "Soufflet Mixte",
+    "ar": "Soufflet Mixte"
+   },
+   "ingredients": [],
+   "prices": [
+    550
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "3dd76478-f8d6-4958-867e-125427bf6eb7",
+   "category_id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "group_id": "4c3a00c4-f886-4571-8d19-900d359538e9",
+   "position": 5,
+   "name": {
+    "en": "Soufflet 3 Fromages",
+    "fr": "Soufflet 3 Fromages",
+    "ar": "Soufflet 3 Fromages"
+   },
+   "ingredients": [],
+   "prices": [
+    600
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "42d5333f-2528-4e46-8388-d8273a9738e2",
+   "category_id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "group_id": "fbf86e1a-3028-4b2c-8682-4db21586ba37",
+   "position": 0,
+   "name": {
+    "en": "Plat Chawarma",
+    "fr": "Plat Chawarma",
+    "ar": "Plat Chawarma"
+   },
+   "ingredients": [],
+   "prices": [
+    650
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "d504774f-9bca-4fe7-885f-942881f042c1",
+   "category_id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "group_id": "fbf86e1a-3028-4b2c-8682-4db21586ba37",
+   "position": 1,
+   "name": {
+    "en": "Plat Escalope Grillé",
+    "fr": "Plat Escalope Grillé",
+    "ar": "Plat Escalope Grillé"
+   },
+   "ingredients": [],
+   "prices": [
+    700
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "bf4448e7-49ee-4631-8863-00c0d493c4ec",
+   "category_id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "group_id": "fbf86e1a-3028-4b2c-8682-4db21586ba37",
+   "position": 2,
+   "name": {
+    "en": "Plat Kebab Poulet",
+    "fr": "Plat Kebab Poulet",
+    "ar": "Plat Kebab Poulet"
+   },
+   "ingredients": [],
+   "prices": [
+    700
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "0714fa1c-e97c-4bf1-8614-d09dbadd55cd",
+   "category_id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "group_id": "fbf86e1a-3028-4b2c-8682-4db21586ba37",
+   "position": 3,
+   "name": {
+    "en": "Plat Cuisses Poulet Mariné",
+    "fr": "Plat Cuisses Poulet Mariné",
+    "ar": "Plat Cuisses Poulet Mariné"
+   },
+   "ingredients": [],
+   "prices": [
+    700
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "3e810641-ecca-4adc-8659-394308d9760d",
+   "category_id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "group_id": "fbf86e1a-3028-4b2c-8682-4db21586ba37",
+   "position": 4,
+   "name": {
+    "en": "Plat Poulet à la Malinaise",
+    "fr": "Plat Poulet à la Malinaise",
+    "ar": "Plat Poulet à la Malinaise"
+   },
+   "ingredients": [],
+   "prices": [
+    750
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "8170c778-7d0a-46fd-86ce-343465290ab9",
+   "category_id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "group_id": "fbf86e1a-3028-4b2c-8682-4db21586ba37",
+   "position": 5,
+   "name": {
+    "en": "Plat Poulet Mariné",
+    "fr": "Plat Poulet Mariné",
+    "ar": "Plat Poulet Mariné"
+   },
+   "ingredients": [],
+   "prices": [
+    750
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "41324af8-7b56-4232-8512-d16cb0887640",
+   "category_id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "group_id": "fbf86e1a-3028-4b2c-8682-4db21586ba37",
+   "position": 6,
+   "name": {
+    "en": "Plat Abats",
+    "fr": "Plat Abats",
+    "ar": "Plat Abats"
+   },
+   "ingredients": [],
+   "prices": [
+    750
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "8c31bab7-d63c-43b4-8b9d-1274956cc535",
+   "category_id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "group_id": "fbf86e1a-3028-4b2c-8682-4db21586ba37",
+   "position": 7,
+   "name": {
+    "en": "Plat Poulet à la Crème",
+    "fr": "Plat Poulet à la Crème",
+    "ar": "Plat Poulet à la Crème"
+   },
+   "ingredients": [],
+   "prices": [
+    850
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "6a47e7c7-9c79-443a-8ecf-b02bf17738af",
+   "category_id": "77d4295d-def5-460e-80af-313865e78f3f",
+   "group_id": "fbf86e1a-3028-4b2c-8682-4db21586ba37",
+   "position": 8,
+   "name": {
+    "en": "Plat Cordon Bleu",
+    "fr": "Plat Cordon Bleu",
+    "ar": "Plat Cordon Bleu"
+   },
+   "ingredients": [],
+   "prices": [
+    900
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "898dda62-5663-4a81-825a-12e2002533ee",
+   "category_id": "5058513f-9da7-4035-8a49-69ec706faa89",
+   "group_id": "123d7e23-c89d-4a91-85af-3253ef4d4d3e",
+   "position": 0,
+   "name": {
+    "en": "Plat Kebab Viande",
+    "fr": "Plat Kebab Viande",
+    "ar": "Plat Kebab Viande"
+   },
+   "ingredients": [],
+   "prices": [
+    750
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "05533aca-2459-4e3a-8033-f331ad4fda25",
+   "category_id": "5058513f-9da7-4035-8a49-69ec706faa89",
+   "group_id": "123d7e23-c89d-4a91-85af-3253ef4d4d3e",
+   "position": 1,
+   "name": {
+    "en": "Plat Steak à Cheval",
+    "fr": "Plat Steak à Cheval",
+    "ar": "Plat Steak à Cheval"
+   },
+   "ingredients": [],
+   "prices": [
+    900
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "50829c19-6c77-4188-8d51-6ef9c8e8f632",
+   "category_id": "5058513f-9da7-4035-8a49-69ec706faa89",
+   "group_id": "123d7e23-c89d-4a91-85af-3253ef4d4d3e",
+   "position": 2,
+   "name": {
+    "en": "Plat Entrecôte de Bœuf",
+    "fr": "Plat Entrecôte de Bœuf",
+    "ar": "Plat Entrecôte de Bœuf"
+   },
+   "ingredients": [],
+   "prices": [
+    1300
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "a83bd436-bdfb-4ccb-8232-9b608eb359d0",
+   "category_id": "5058513f-9da7-4035-8a49-69ec706faa89",
+   "group_id": "123d7e23-c89d-4a91-85af-3253ef4d4d3e",
+   "position": 3,
+   "name": {
+    "en": "Machawi Smile Food (2 people)",
+    "fr": "Machawi Smile Food (2 personnes)",
+    "ar": "مشاوي سمايل فود (لشخصين)"
+   },
+   "ingredients": [],
+   "prices": [
+    2500
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "4b31a9ad-4ee2-41a8-8e86-1d14178b2821",
+   "category_id": "5058513f-9da7-4035-8a49-69ec706faa89",
+   "group_id": "123d7e23-c89d-4a91-85af-3253ef4d4d3e",
+   "position": 4,
+   "name": {
+    "en": "Machawi Smile Food (3 people)",
+    "fr": "Machawi Smile Food (3 personnes)",
+    "ar": "مشاوي سمايل فود (لثلاثة أشخاص)"
+   },
+   "ingredients": [],
+   "prices": [
+    3500
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "14696661-93a2-4c0a-8c6b-06057670bff6",
+   "category_id": "5058513f-9da7-4035-8a49-69ec706faa89",
+   "group_id": "123d7e23-c89d-4a91-85af-3253ef4d4d3e",
+   "position": 5,
+   "name": {
+    "en": "Machawi Smile Food (family)",
+    "fr": "Machawi Smile Food (familiale)",
+    "ar": "مشاوي سمايل فود (للعائلة)"
+   },
+   "ingredients": [],
+   "prices": [
+    5000
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "df9b0218-e9f4-42ab-8743-fb33f108b4f3",
+   "category_id": "eb157e10-cf8b-42d1-8abd-18bf5107d15a",
+   "group_id": "4729c3b4-f247-44ad-854e-7d48a591886e",
+   "position": 0,
+   "name": {
+    "en": "Macaronie Thon Rouge",
+    "fr": "Macaronie Thon Rouge",
+    "ar": "Macaronie Thon Rouge"
+   },
+   "ingredients": [],
+   "prices": [
+    600
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "fc8d52f0-3fa2-4e57-8d7d-d629dd0d65e2",
+   "category_id": "eb157e10-cf8b-42d1-8abd-18bf5107d15a",
+   "group_id": "4729c3b4-f247-44ad-854e-7d48a591886e",
+   "position": 1,
+   "name": {
+    "en": "Farfalle Poulet",
+    "fr": "Farfalle Poulet",
+    "ar": "Farfalle Poulet"
+   },
+   "ingredients": [],
+   "prices": [
+    600
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "dee2f49c-330d-4fb8-8e3d-4bed9bc6db37",
+   "category_id": "eb157e10-cf8b-42d1-8abd-18bf5107d15a",
+   "group_id": "4729c3b4-f247-44ad-854e-7d48a591886e",
+   "position": 2,
+   "name": {
+    "en": "Tagliatelles au Poulet",
+    "fr": "Tagliatelles au Poulet",
+    "ar": "Tagliatelles au Poulet"
+   },
+   "ingredients": [],
+   "prices": [
+    600
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "e4776287-b02e-4b52-8da2-8e6a73d44b34",
+   "category_id": "014f66ea-ea49-4e05-8e0d-7ceab40cb287",
+   "group_id": "0d034a8f-056d-47d1-8d8b-6dae2eb71c0c",
+   "position": 0,
+   "name": {
+    "en": "Gratin Poulet",
+    "fr": "Gratin Poulet",
+    "ar": "Gratin Poulet"
+   },
+   "ingredients": [],
+   "prices": [
+    600
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "e05a0eb6-ede2-4c47-8450-2248471e0b04",
+   "category_id": "014f66ea-ea49-4e05-8e0d-7ceab40cb287",
+   "group_id": "0d034a8f-056d-47d1-8d8b-6dae2eb71c0c",
+   "position": 1,
+   "name": {
+    "en": "Gratin Viande Hachée",
+    "fr": "Gratin Viande Hachée",
+    "ar": "Gratin Viande Hachée"
+   },
+   "ingredients": [],
+   "prices": [
+    650
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "a6874f94-da0e-4a9d-8bbb-be1a8055f66d",
+   "category_id": "014f66ea-ea49-4e05-8e0d-7ceab40cb287",
+   "group_id": "0d034a8f-056d-47d1-8d8b-6dae2eb71c0c",
+   "position": 2,
+   "name": {
+    "en": "Gratin Mixte",
+    "fr": "Gratin Mixte",
+    "ar": "Gratin Mixte"
+   },
+   "ingredients": [],
+   "prices": [
+    700
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "b8066158-b4a3-4681-8055-0837071304e9",
+   "category_id": "014f66ea-ea49-4e05-8e0d-7ceab40cb287",
+   "group_id": "0d034a8f-056d-47d1-8d8b-6dae2eb71c0c",
+   "position": 3,
+   "name": {
+    "en": "Gratin Crevettes",
+    "fr": "Gratin Crevettes",
+    "ar": "Gratin Crevettes"
+   },
+   "ingredients": [],
+   "prices": [
+    1000
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "abe22346-7571-4353-8cbd-bfd6616f9c34",
+   "category_id": "c9adf017-cea1-4c9d-8a60-f31c03e43d66",
+   "group_id": "71324034-421e-4430-8894-dc33e14c044d",
+   "position": 0,
+   "name": {
+    "en": "Crème Légumes",
+    "fr": "Crème Légumes",
+    "ar": "Crème Légumes"
+   },
+   "ingredients": [],
+   "prices": [
+    250
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "17735c8f-b08e-4dd3-82a8-982a5cc8f051",
+   "category_id": "c9adf017-cea1-4c9d-8a60-f31c03e43d66",
+   "group_id": "71324034-421e-4430-8894-dc33e14c044d",
+   "position": 1,
+   "name": {
+    "en": "Soupe de Poulet au Fromage",
+    "fr": "Soupe de Poulet au Fromage",
+    "ar": "Soupe de Poulet au Fromage"
+   },
+   "ingredients": [],
+   "prices": [
+    350
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "cd00f6c6-deff-4ee4-84bf-f97afc660e5d",
+   "category_id": "c9adf017-cea1-4c9d-8a60-f31c03e43d66",
+   "group_id": "71324034-421e-4430-8894-dc33e14c044d",
+   "position": 2,
+   "name": {
+    "en": "Soupe de Poisson",
+    "fr": "Soupe de Poisson",
+    "ar": "Soupe de Poisson"
+   },
+   "ingredients": [],
+   "prices": [
+    400
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "1b8299ad-784d-48ef-875f-9eb889373b31",
+   "category_id": "c9adf017-cea1-4c9d-8a60-f31c03e43d66",
+   "group_id": "f784b27e-b19b-407a-83d1-ba9d3fee1c83",
+   "position": 0,
+   "name": {
+    "en": "Chicken + Cheese",
+    "fr": "Poulet + Fromage",
+    "ar": "دجاج + جبن"
+   },
+   "ingredients": [],
+   "prices": [
+    250
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "26d80eb6-bfe7-4a62-85a1-8049f6aec06d",
+   "category_id": "c9adf017-cea1-4c9d-8a60-f31c03e43d66",
+   "group_id": "f784b27e-b19b-407a-83d1-ba9d3fee1c83",
+   "position": 1,
+   "name": {
+    "en": "Minced Meat + Cheese",
+    "fr": "Viande Hachée + Fromage",
+    "ar": "لحم مفروم + جبن"
+   },
+   "ingredients": [],
+   "prices": [
+    350
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "f17465ad-8f9b-42f9-845d-878ccd563f09",
+   "category_id": "c9adf017-cea1-4c9d-8a60-f31c03e43d66",
+   "group_id": "f784b27e-b19b-407a-83d1-ba9d3fee1c83",
+   "position": 2,
+   "name": {
+    "en": "Shrimp",
+    "fr": "Crevettes",
+    "ar": "جمبري"
+   },
+   "ingredients": [],
+   "prices": [
+    400
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "772bf62d-902d-4aaa-85c1-c45e70aba2a7",
+   "category_id": "af2fe77f-f9a7-4883-86f3-9ac2df999dee",
+   "group_id": "8130aae0-56c7-40ea-80e1-f1f573b79b28",
+   "position": 0,
+   "name": {
+    "en": "Salade de Riz",
+    "fr": "Salade de Riz",
+    "ar": "Salade de Riz"
+   },
+   "ingredients": [
+    "rice",
+    "corn",
+    "tuna",
+    "egg",
+    "tmt",
+    "peas",
+    "mayo"
+   ],
+   "prices": [
+    350
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "57ba8b2d-7305-4204-8d5e-b51316f20ec4",
+   "category_id": "af2fe77f-f9a7-4883-86f3-9ac2df999dee",
+   "group_id": "8130aae0-56c7-40ea-80e1-f1f573b79b28",
+   "position": 1,
+   "name": {
+    "en": "Salade Variée",
+    "fr": "Salade Variée",
+    "ar": "Salade Variée"
+   },
+   "ingredients": [
+    "fus",
+    "cher",
+    "tuna",
+    "gher",
+    "bol",
+    "egg",
+    "corn",
+    "ch"
+   ],
+   "prices": [
+    450
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "4ed83d58-3a65-4734-85c6-ebe2c21b1424",
+   "category_id": "af2fe77f-f9a7-4883-86f3-9ac2df999dee",
+   "group_id": "8130aae0-56c7-40ea-80e1-f1f573b79b28",
+   "position": 2,
+   "name": {
+    "en": "Salade César",
+    "fr": "Salade César",
+    "ar": "Salade César"
+   },
+   "ingredients": [
+    "rom",
+    "chk",
+    "bread",
+    "ch",
+    "cher",
+    "mayo"
+   ],
+   "prices": [
+    600
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "4b8607a7-6f2e-418d-8233-abdff56d1afe",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "d931ecfd-b562-4ae1-8818-2b932e413c9a",
+   "position": 0,
+   "name": {
+    "en": "Cheese Cake",
+    "fr": "Cheese Cake",
+    "ar": "Cheese Cake"
+   },
+   "ingredients": [],
+   "prices": [
+    350
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "0f18f3be-b7c1-4508-8a2d-3bfef7c66bbf",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "d931ecfd-b562-4ae1-8818-2b932e413c9a",
+   "position": 1,
+   "name": {
+    "en": "Crème Brûlée",
+    "fr": "Crème Brûlée",
+    "ar": "Crème Brûlée"
+   },
+   "ingredients": [],
+   "prices": [
+    250
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "3e0bcaee-8987-408e-89f4-582fe79c18b0",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "d931ecfd-b562-4ae1-8818-2b932e413c9a",
+   "position": 2,
+   "name": {
+    "en": "Tiramisu",
+    "fr": "Tiramisu",
+    "ar": "Tiramisu"
+   },
+   "ingredients": [],
+   "prices": [
+    200
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "c687c344-d06e-4f47-8d06-ba717bccc885",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "c7eea21c-aba9-49c0-8b0f-b511e392fa75",
+   "position": 0,
+   "name": {
+    "en": "Simple",
+    "fr": "Simple",
+    "ar": "Simple"
+   },
+   "ingredients": [],
+   "prices": [
+    250,
+    300
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "43941527-0bc0-49ad-85ed-bd3ff9977302",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "c7eea21c-aba9-49c0-8b0f-b511e392fa75",
+   "position": 1,
+   "name": {
+    "en": "Banane",
+    "fr": "Banane",
+    "ar": "Banane"
+   },
+   "ingredients": [],
+   "prices": [
+    350,
+    450
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "a086fd54-0fe1-4b19-8a16-0f1a89c399db",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "c7eea21c-aba9-49c0-8b0f-b511e392fa75",
+   "position": 2,
+   "name": {
+    "en": "Ananas",
+    "fr": "Ananas",
+    "ar": "Ananas"
+   },
+   "ingredients": [],
+   "prices": [
+    350,
+    450
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "22eca963-7fc9-4c43-8eb1-76a6a55e1c36",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "c7eea21c-aba9-49c0-8b0f-b511e392fa75",
+   "position": 3,
+   "name": {
+    "en": "Fraise",
+    "fr": "Fraise",
+    "ar": "Fraise"
+   },
+   "ingredients": [],
+   "prices": [
+    400,
+    450
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "e0305098-0d6a-4730-8c8c-1f079ebc4301",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "c7eea21c-aba9-49c0-8b0f-b511e392fa75",
+   "position": 4,
+   "name": {
+    "en": "Noisette",
+    "fr": "Noisette",
+    "ar": "Noisette"
+   },
+   "ingredients": [],
+   "prices": [
+    450,
+    500
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "8c6a6747-a255-4a65-86ef-1a984ba4e89e",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "c7eea21c-aba9-49c0-8b0f-b511e392fa75",
+   "position": 5,
+   "name": {
+    "en": "2 Fruits",
+    "fr": "2 Fruits",
+    "ar": "2 Fruits"
+   },
+   "ingredients": [],
+   "prices": [
+    400,
+    500
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "cc816fd5-5698-4610-89e5-26c157054c88",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "c7eea21c-aba9-49c0-8b0f-b511e392fa75",
+   "position": 6,
+   "name": {
+    "en": "3 Fruits",
+    "fr": "3 Fruits",
+    "ar": "3 Fruits"
+   },
+   "ingredients": [],
+   "prices": [
+    450,
+    550
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "5053a8f8-6bbd-4eda-8cdc-f8de0e566186",
+   "category_id": "5c867382-eb6f-45b3-8a15-25ec04dba282",
+   "group_id": "c7eea21c-aba9-49c0-8b0f-b511e392fa75",
+   "position": 7,
+   "name": {
+    "en": "Spécial",
+    "fr": "Spécial",
+    "ar": "Spécial"
+   },
+   "ingredients": [],
+   "prices": [
+    550,
+    650
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "c3ddf624-c53d-40a8-8a99-ca381dbc0f15",
+   "category_id": "78397b26-856f-4142-8a70-b9bce0e40f17",
+   "group_id": "9763fa46-b038-4957-8fae-3ef57d1f9a09",
+   "position": 0,
+   "name": {
+    "en": "Jus Fraise",
+    "fr": "Jus Fraise",
+    "ar": "Jus Fraise"
+   },
+   "ingredients": [],
+   "prices": [
+    250
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "e53023e3-03c9-4ec6-8034-0f735a50d79e",
+   "category_id": "78397b26-856f-4142-8a70-b9bce0e40f17",
+   "group_id": "9763fa46-b038-4957-8fae-3ef57d1f9a09",
+   "position": 1,
+   "name": {
+    "en": "Jus Banane",
+    "fr": "Jus Banane",
+    "ar": "Jus Banane"
+   },
+   "ingredients": [],
+   "prices": [
+    250
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "4cbe9673-ef17-4c67-8eea-62f568fedf81",
+   "category_id": "78397b26-856f-4142-8a70-b9bce0e40f17",
+   "group_id": "9763fa46-b038-4957-8fae-3ef57d1f9a09",
+   "position": 2,
+   "name": {
+    "en": "Jus Orange",
+    "fr": "Jus Orange",
+    "ar": "Jus Orange"
+   },
+   "ingredients": [],
+   "prices": [
+    250
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "ad1a7cfe-9189-4067-8038-845fd68b40c1",
+   "category_id": "78397b26-856f-4142-8a70-b9bce0e40f17",
+   "group_id": "9763fa46-b038-4957-8fae-3ef57d1f9a09",
+   "position": 3,
+   "name": {
+    "en": "Jus Citron",
+    "fr": "Jus Citron",
+    "ar": "Jus Citron"
+   },
+   "ingredients": [],
+   "prices": [
+    250
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "5c79577a-a212-445e-8873-30ff4e416bb3",
+   "category_id": "78397b26-856f-4142-8a70-b9bce0e40f17",
+   "group_id": "9763fa46-b038-4957-8fae-3ef57d1f9a09",
+   "position": 4,
+   "name": {
+    "en": "Jus Mojito",
+    "fr": "Jus Mojito",
+    "ar": "Jus Mojito"
+   },
+   "ingredients": [],
+   "prices": [
+    350
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "f3fc95b0-44fd-4284-8bbd-c3f01a92cbf1",
+   "category_id": "78397b26-856f-4142-8a70-b9bce0e40f17",
+   "group_id": "9763fa46-b038-4957-8fae-3ef57d1f9a09",
+   "position": 5,
+   "name": {
+    "en": "Jus Cocktail",
+    "fr": "Jus Cocktail",
+    "ar": "Jus Cocktail"
+   },
+   "ingredients": [],
+   "prices": [
+    400
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "b941650c-a57f-4c20-8bad-a52096b3bde9",
+   "category_id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "group_id": "5ef6c217-6197-4aa6-8fa7-8202cf150b36",
+   "position": 0,
+   "name": {
+    "en": "Boisson Gazeuse",
+    "fr": "Boisson Gazeuse",
+    "ar": "Boisson Gazeuse"
+   },
+   "ingredients": [
+    "1 L"
+   ],
+   "prices": [
+    150
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "e6fd876a-9b2f-4492-8ce2-d77f9da2d2f7",
+   "category_id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "group_id": "5ef6c217-6197-4aa6-8fa7-8202cf150b36",
+   "position": 1,
+   "name": {
+    "en": "Jus",
+    "fr": "Jus",
+    "ar": "Jus"
+   },
+   "ingredients": [
+    "1 L"
+   ],
+   "prices": [
+    150
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "15e53c4f-fae6-43f5-8084-c18bbeba2ce6",
+   "category_id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "group_id": "5ef6c217-6197-4aa6-8fa7-8202cf150b36",
+   "position": 2,
+   "name": {
+    "en": "Canette Coca",
+    "fr": "Canette Coca",
+    "ar": "Canette Coca"
+   },
+   "ingredients": [
+    "25 cl"
+   ],
+   "prices": [
+    100
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "47ac2620-3862-4b09-8a39-8bb405de391d",
+   "category_id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "group_id": "5ef6c217-6197-4aa6-8fa7-8202cf150b36",
+   "position": 3,
+   "name": {
+    "en": "Boisson Coca",
+    "fr": "Boisson Coca",
+    "ar": "Boisson Coca"
+   },
+   "ingredients": [
+    "50 cl"
+   ],
+   "prices": [
+    90
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "7e90e829-bedb-496f-8c66-eb87e5e9d967",
+   "category_id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "group_id": "5ef6c217-6197-4aa6-8fa7-8202cf150b36",
+   "position": 4,
+   "name": {
+    "en": "Boisson Coca",
+    "fr": "Boisson Coca",
+    "ar": "Boisson Coca"
+   },
+   "ingredients": [
+    "33 cl"
+   ],
+   "prices": [
+    70
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "662a7643-fec9-415a-8a45-5ab1ee70421c",
+   "category_id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "group_id": "5ef6c217-6197-4aa6-8fa7-8202cf150b36",
+   "position": 5,
+   "name": {
+    "en": "Boisson Gazeuse",
+    "fr": "Boisson Gazeuse",
+    "ar": "Boisson Gazeuse"
+   },
+   "ingredients": [
+    "33 cl"
+   ],
+   "prices": [
+    60
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "446a87fa-2277-4cdf-8ad9-533c0b7c4cdd",
+   "category_id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "group_id": "5ef6c217-6197-4aa6-8fa7-8202cf150b36",
+   "position": 6,
+   "name": {
+    "en": "Jus",
+    "fr": "Jus",
+    "ar": "Jus"
+   },
+   "ingredients": [
+    "33 cl"
+   ],
+   "prices": [
+    70
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "87eb7c89-07e0-469b-87c0-c0f8906b6e28",
+   "category_id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "group_id": "5ef6c217-6197-4aa6-8fa7-8202cf150b36",
+   "position": 7,
+   "name": {
+    "en": "Eau Minérale",
+    "fr": "Eau Minérale",
+    "ar": "Eau Minérale"
+   },
+   "ingredients": [
+    "1.5 L"
+   ],
+   "prices": [
+    50
+   ],
+   "is_available": true,
+   "is_visible": true
+  },
+  {
+   "id": "d3e44820-e56d-4f00-8bab-f28dc0f7af85",
+   "category_id": "b73c2388-c7c5-4acf-80c5-d23c9b561d74",
+   "group_id": "5ef6c217-6197-4aa6-8fa7-8202cf150b36",
+   "position": 8,
+   "name": {
+    "en": "Eau Minérale",
+    "fr": "Eau Minérale",
+    "ar": "Eau Minérale"
+   },
+   "ingredients": [
+    "0.5 L"
+   ],
+   "prices": [
+    30
+   ],
+   "is_available": true,
+   "is_visible": true
+  }
+ ],
+ "supplements": [
+  {
+   "id": "8a65a296-0ec7-4f92-804c-06e4b7b95198",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "position": 0,
+   "name": {
+    "en": "Meat",
+    "fr": "Viande",
+    "ar": "لحم"
+   },
+   "prices": [
+    200
+   ],
+   "is_available": true
+  },
+  {
+   "id": "3e1ad4bf-8a5d-4fd7-8d21-13574a169a29",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "position": 1,
+   "name": {
+    "en": "White sauce",
+    "fr": "Sauce blanche",
+    "ar": "صلصة بيضاء"
+   },
+   "prices": [
+    100
+   ],
+   "is_available": true
+  },
+  {
+   "id": "4e6ffb19-ee29-4ae2-818c-f3d6b7407754",
+   "category_id": "5f432551-f322-4e3d-859b-0b3f8ee2c096",
+   "position": 2,
+   "name": {
+    "en": "Cheeses",
+    "fr": "Fromages",
+    "ar": "جبن"
+   },
+   "prices": [
+    200
+   ],
+   "is_available": true
+  },
+  {
+   "id": "a14e1529-9612-42b8-8b1d-497483f1f1c1",
+   "category_id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "position": 0,
+   "name": {
+    "en": "Minced meat",
+    "fr": "Viande hachée",
+    "ar": "لحم مفروم"
+   },
+   "prices": [
+    200
+   ],
+   "is_available": true
+  },
+  {
+   "id": "ffac021d-201e-4749-860f-46e59ad088af",
+   "category_id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "position": 1,
+   "name": {
+    "en": "Cheeses (cheddar, rouge, gruyère)",
+    "fr": "Fromages (cheddar, rouge, gruyère)",
+    "ar": "جبن (شيدر، أحمر، غرويير)"
+   },
+   "prices": [
+    200
+   ],
+   "is_available": true
+  },
+  {
+   "id": "54679bd5-f948-4148-8a7f-1fd2e13e3428",
+   "category_id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "position": 2,
+   "name": {
+    "en": "Cheese sauce",
+    "fr": "Sauce fromagère",
+    "ar": "صلصة الجبن"
+   },
+   "prices": [
+    100
+   ],
+   "is_available": true
+  },
+  {
+   "id": "74094848-eaca-432e-8c17-b495c72b084c",
+   "category_id": "e3bdc959-14fe-4a0d-8f8b-37d53a762ddd",
+   "position": 3,
+   "name": {
+    "en": "Egg",
+    "fr": "Œuf",
+    "ar": "بيضة"
+   },
+   "prices": [
+    50
+   ],
+   "is_available": true
+  },
+  {
+   "id": "4d94432e-dad1-412a-8cac-6ab898e9e582",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "position": 0,
+   "name": {
+    "en": "Meat",
+    "fr": "Viande",
+    "ar": "لحم"
+   },
+   "prices": [
+    200
+   ],
+   "is_available": true
+  },
+  {
+   "id": "cc8c3c16-2ccc-4251-8c9e-cd30d2191535",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "position": 1,
+   "name": {
+    "en": "Cheeses (cheddar, rouge, gruyère)",
+    "fr": "Fromages (cheddar, rouge, gruyère)",
+    "ar": "جبن (شيدر، أحمر، غرويير)"
+   },
+   "prices": [
+    150
+   ],
+   "is_available": true
+  },
+  {
+   "id": "e763cdf6-a8fb-42d2-8861-23d14e5437f0",
+   "category_id": "45d29677-11ea-442f-8cf8-61fd9fcd1d14",
+   "position": 2,
+   "name": {
+    "en": "Cheese sauce",
+    "fr": "Sauce fromagère",
+    "ar": "صلصة الجبن"
+   },
+   "prices": [
+    100
+   ],
+   "is_available": true
+  },
+  {
+   "id": "ebd9c246-264d-4f10-8cbb-8fb7ccc056a7",
+   "category_id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "position": 0,
+   "name": {
+    "en": "Gratinée",
+    "fr": "Gratinée",
+    "ar": "تغطية بالجبن المذوّب"
+   },
+   "prices": [
+    100,
+    150,
+    200
+   ],
+   "is_available": true
+  },
+  {
+   "id": "1562c6f5-1660-4652-8dc4-778311aa34d7",
+   "category_id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "position": 1,
+   "name": {
+    "en": "Cheeses (cheddar, rouge, gruyère)",
+    "fr": "Fromages (cheddar, rouge, gruyère)",
+    "ar": "جبن (شيدر، أحمر، غرويير)"
+   },
+   "prices": [
+    100,
+    150,
+    200
+   ],
+   "is_available": true
+  },
+  {
+   "id": "e57cce67-57a9-454b-8e76-1623b8317e57",
+   "category_id": "867c23c5-a35e-4698-8215-5a5863e745d4",
+   "position": 2,
+   "name": {
+    "en": "Cheese sauce",
+    "fr": "Sauce fromagère",
+    "ar": "صلصة الجبن"
+   },
+   "prices": [
+    50
+   ],
+   "is_available": true
+  },
+  {
+   "id": "678a5b9c-28d6-4d37-809c-8d47d375038b",
+   "category_id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "position": 0,
+   "name": {
+    "en": "Meat",
+    "fr": "Viande",
+    "ar": "لحم"
+   },
+   "prices": [
+    150
+   ],
+   "is_available": true
+  },
+  {
+   "id": "aca9e189-7377-4769-88a6-26d5b77bc68c",
+   "category_id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "position": 1,
+   "name": {
+    "en": "Cheeses (cheddar, rouge, gruyère)",
+    "fr": "Fromages (cheddar, rouge, gruyère)",
+    "ar": "جبن (شيدر، أحمر، غرويير)"
+   },
+   "prices": [
+    150
+   ],
+   "is_available": true
+  },
+  {
+   "id": "39ea887f-27e6-4614-8bf2-6f033dc14de8",
+   "category_id": "b788797b-9f03-4d6c-8f78-5d8b9028a9fb",
+   "position": 2,
+   "name": {
+    "en": "Cheese sauce",
+    "fr": "Sauce fromagère",
+    "ar": "صلصة الجبن"
+   },
+   "prices": [
+    50
+   ],
+   "is_available": true
+  },
+  {
+   "id": "082ab3d1-4253-42c9-8198-90552aa8d39a",
+   "category_id": "eb157e10-cf8b-42d1-8abd-18bf5107d15a",
+   "position": 0,
+   "name": {
+    "en": "Red cheese",
+    "fr": "Fromage rouge",
+    "ar": "جبن أحمر"
+   },
+   "prices": [
+    200
+   ],
+   "is_available": true
+  },
+  {
+   "id": "ffc74ecf-3f86-4f8c-8a0c-89b40d583ca0",
+   "category_id": "eb157e10-cf8b-42d1-8abd-18bf5107d15a",
+   "position": 1,
+   "name": {
+    "en": "Gruyère cheese",
+    "fr": "Gruyère",
+    "ar": "جبن غرويير"
+   },
+   "prices": [
+    200
+   ],
+   "is_available": true
+  },
+  {
+   "id": "b52993cb-4403-41d6-8046-99da4e57b045",
+   "category_id": "eb157e10-cf8b-42d1-8abd-18bf5107d15a",
+   "position": 2,
+   "name": {
+    "en": "Camembert cheese",
+    "fr": "Camembert",
+    "ar": "جبن كامومبير"
+   },
+   "prices": [
+    150
+   ],
+   "is_available": true
+  },
+  {
+   "id": "056a7b77-8068-4163-83ae-bcb1cd666a15",
+   "category_id": "014f66ea-ea49-4e05-8e0d-7ceab40cb287",
+   "position": 0,
+   "name": {
+    "en": "Salad",
+    "fr": "Salade",
+    "ar": "سلطة"
+   },
+   "prices": [
+    100
+   ],
+   "is_available": true
+  },
+  {
+   "id": "dc18d073-8627-441b-88f2-eee8bd6e034d",
+   "category_id": "014f66ea-ea49-4e05-8e0d-7ceab40cb287",
+   "position": 1,
+   "name": {
+    "en": "Fries",
+    "fr": "Frites",
+    "ar": "بطاطا مقلية"
+   },
+   "prices": [
+    100
+   ],
+   "is_available": true
+  },
+  {
+   "id": "1979ffbc-72fe-476a-80a0-1b9b91179a95",
+   "category_id": "014f66ea-ea49-4e05-8e0d-7ceab40cb287",
+   "position": 2,
+   "name": {
+    "en": "Rice",
+    "fr": "Riz",
+    "ar": "أرز"
+   },
+   "prices": [
+    150
+   ],
+   "is_available": true
+  }
+ ],
+ "delivery_zones": [
+  {
+   "id": "jijel",
+   "position": 0,
+   "name": {
+    "en": "Jijel (town)",
+    "fr": "Jijel (ville)",
+    "ar": "جيجل (المدينة)"
+   },
+   "fee": 300,
+   "is_active": true
+  },
+  {
+   "id": "mez",
+   "position": 1,
+   "name": {
+    "en": "Mezghitane / Haraten",
+    "fr": "Mezghitane / Haraten",
+    "ar": "مزغيطان / حراتن"
+   },
+   "fee": 450,
+   "is_active": true
+  },
+  {
+   "id": "far",
+   "position": 2,
+   "name": {
+    "en": "El Aouana / Taher / Kaous",
+    "fr": "El Aouana / Taher / Kaous",
+    "ar": "العوانة / الطاهير / قاوس"
+   },
+   "fee": 600,
+   "is_active": true
+  }
+ ],
+ "restaurant_settings": [
+  {
+   "id": 1,
+   "shop": {
+    "lat": 36.8063112,
+    "lng": 5.7488661,
+    "url": "https://maps.app.goo.gl/yCwh8jLaycnybaS99",
+    "addr": {
+     "en": "",
+     "fr": "",
+     "ar": ""
+    }
+   },
+   "whatsapp": "213781673388",
+   "currency": "DA",
+   "ordering_enabled": true,
+   "dine_in_enabled": true,
+   "dine_in_auto_approve": false,
+   "order_prefix": "SF"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "template-dashboard",
+  "productName": "My Restaurant Dashboard",
+  "version": "1.0.0",
+  "description": "My Restaurant - desktop dashboard (orders, menu, settings).",
+  "main": "main.js",
+  "private": true,
+  "author": "My Restaurant",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "icon": "node tools/make-ico.mjs",
+    "build": "pwsh -NoProfile -File build.ps1"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2"
+  }
+}
