@@ -1,0 +1,58 @@
+{
+  "slug": "mega-pizza-jijel",
+  "name": "Mega Pizza Jijel",
+  "namePascal": "MegaPizzaJijel",
+  "tagline": {
+    "en": "Hot pizza, made fresh in Jijel",
+    "fr": "Pizza chaude, préparée fraîche à Jijel",
+    "ar": "بيتزا ساخنة طازجة من جيجل"
+  },
+  "siteUrl": "https://example.com",
+  "orderPrefix": "MPJ",
+  "currency": "DA",
+  "phones": [
+    "0600000000",
+    "0600000001"
+  ],
+  "whatsapp": "213600000000",
+  "logo": {
+    "wide": "img/logo.webp",
+    "icon": "favicon.png"
+  },
+  "colors": {
+    "primary": "#8f1d2c",
+    "primaryDark": "#64101c",
+    "primaryDeep": "#4b0b13",
+    "primarySoft": "#a82435",
+    "accent": "#f0b400",
+    "accentLight": "#ffd23f",
+    "orange": "#ee6f2d",
+    "orangeDark": "#b8470c",
+    "cream": "#fbf6ee",
+    "paper": "#fffdf9",
+    "ink": "#2a1a17",
+    "muted": "#7a6860",
+    "line": "#ead9c3"
+  },
+  "features": {
+    "delivery": true,
+    "pickup": true,
+    "dineIn": true,
+    "dineInAutoApprove": false
+  },
+  "supabase": {
+    "url": "https://rkmwwszkispxkddbuqo.supabase.co",
+    "key": "sb_publishable_xb2oCAaG0inOxMkFk2BAgQ_gNSLphMN"
+  },
+  "android": {
+    "packageBase": "dz.megapizzajijel"
+  },
+  "desktop": {
+    "appId": "dz.megapizzajijel.dashboard",
+    "productName": "Mega Pizza Jijel Dashboard"
+  },
+  "_appliedPhones": [
+    "0600000000",
+    "0600000001"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "mega-pizza-jijel-dashboard",
+  "productName": "Mega Pizza Jijel Dashboard",
+  "version": "1.0.0",
+  "description": "Mega Pizza Jijel - desktop dashboard (orders, menu, settings).",
+  "main": "main.js",
+  "private": true,
+  "author": "Mega Pizza Jijel",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "icon": "node tools/make-ico.mjs",
+    "build": "pwsh -NoProfile -File build.ps1"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2"
+  }
+}
