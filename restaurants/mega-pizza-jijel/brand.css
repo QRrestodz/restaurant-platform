@@ -1,18 +1,18 @@
 /* Mega Pizza Jijel - generated brand theme (from brand.json; do not edit by hand). */
 :root {
-  --b-primary: #8f1d2c;
-  --b-primary-dark: #64101c;
-  --b-primary-deep: #4b0b13;
-  --b-primary-soft: #a82435;
-  --b-accent: #f0b400;
-  --b-accent-light: #ffd23f;
-  --b-orange: #ee6f2d;
-  --b-orange-dark: #b8470c;
-  --b-cream: #fbf6ee;
-  --b-paper: #fffdf9;
-  --b-ink: #2a1a17;
-  --b-muted: #7a6860;
-  --b-line: #ead9c3;
+  --b-primary: #ff385c;
+  --b-primary-dark: #e00b41;
+  --b-primary-deep: #222222;
+  --b-primary-soft: #ff385c;
+  --b-accent: #222222;
+  --b-accent-light: #ffffff;
+  --b-orange: #ff385c;
+  --b-orange-dark: #e00b41;
+  --b-cream: #ffffff;
+  --b-paper: #ffffff;
+  --b-ink: #222222;
+  --b-muted: #6a6a6a;
+  --b-line: #dddddd;
   /* shared dashboard tokens (admin.css declares the same names) */
   --cr: var(--b-primary);
   --cr2: var(--b-primary-dark);

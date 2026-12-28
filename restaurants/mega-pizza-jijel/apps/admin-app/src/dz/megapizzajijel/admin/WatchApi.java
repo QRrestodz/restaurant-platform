@@ -29,7 +29,7 @@ final class WatchApi {
 
     // Same public values as brand.js (the publishable key is designed to be public).
     // Replaced per restaurant by scripts/apply-brand.mjs from brand.json.
-    static final String SUPABASE_URL = "https://rkmwwszkispxkddbuqo.supabase.co";
+    static final String SUPABASE_URL = "https://rkmwwszskispxkddbuqo.supabase.co";
     static final String SUPABASE_KEY = "sb_publishable_xb2oCAaG0inOxMkFk2BAgQ_gNSLphMN";
 
     static final class Order {

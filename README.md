@@ -15,7 +15,7 @@ restaurant-platform/
 ├── template/                  ← brand-neutral template ("My Restaurant"), copy this
 ├── restaurants/
 │   ├── smile-food/            ← first client clone (Smile Food branding, real menu, built APKs + desktop)
-│   └── mega-pizza-jijel/      ← our first restaurant (Supabase project rkmwwszkispxkddbuqo; brand/menu pending)
+│   └── mega-pizza-jijel/      ← our first restaurant (Supabase project rkmwwszkispxkddbuqo; real menu + design applied, site URL/apps pending)
 ├── scripts/
 │   ├── new-restaurant.ps1     ← copy template → restaurants/<slug> + apply brand + optional builds
 │   └── apply-brand.mjs        ← apply brand.json to a site (web + Android + desktop + seed + icons)
@@ -99,7 +99,7 @@ pwsh -File restaurants\<slug>\desktop-app\build.ps1          # Node 20+; downloa
 | Slug | Brand | Status |
 |------|-------|--------|
 | `smile-food` | Smile Food (`dz.smilefood.*`, `https://qrrestodz.github.io/smile-food-/`) | Cloned with real Smile Food menu + branding; APKs and desktop app built; DB migration `dine-in.sql` ready to run on the existing project — see [restaurants/smile-food/README.md](restaurants/smile-food/README.md) |
-| `mega-pizza-jijel` | Mega Pizza Jijel (`dz.megapizzajijel.*`) | **In progress** — wired to our own Supabase project `rkmwwszkispxkddbuqo`; schema installed, prefix `MPJ`, live order test passed. Pending: logo/icon/colors, real phones/WhatsApp, real menu, site URL, app builds — see [restaurants/mega-pizza-jijel/README.md](restaurants/mega-pizza-jijel/README.md) |
+| `mega-pizza-jijel` | Mega Pizza Jijel (`dz.megapizzajijel.*`) | **In progress** — wired to our own Supabase project `rkmwwszkispxkddbuqo`; schema installed, prefix `MPJ`, real menu (140 items / 18 categories) + phones/WhatsApp/address synced live, Airbnb-inspired design layer applied (`DESIGN.md` + `design.css`), temporary wordmark/icons. Pending: official logo, delivery-zone confirmation, site URL/hosting, app builds — see [restaurants/mega-pizza-jijel/README.md](restaurants/mega-pizza-jijel/README.md) |
 | `template` | My Restaurant (placeholder) | Template / local mock DB |
 
 The original reference site in `..\smile food\` is left untouched.

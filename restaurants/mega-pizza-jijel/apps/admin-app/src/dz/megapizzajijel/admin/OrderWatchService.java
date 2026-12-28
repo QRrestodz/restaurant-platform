@@ -345,7 +345,7 @@ public class OrderWatchService extends Service {
                     .setStyle(new Notification.BigTextStyle().bigText(body))
                     .setContentIntent(pi)
                     .setAutoCancel(true)
-                    .setColor(0xFF8F1D2C)
+                    .setColor(0xFFFF385C)
                     .setCategory(Notification.CATEGORY_MESSAGE)
                     .setVisibility(Notification.VISIBILITY_PUBLIC)
                     .setShowWhen(true)

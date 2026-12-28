@@ -31,7 +31,10 @@ function priceArr(v) {
   const m = String(v).match(/\d+/g) || ['0'];
   return m.map(Number);
 }
-const COLUMNS = { P: [''], MLX: ['M', 'L', 'XL'], MN: ['Mordjane', 'Nutella'] };
+const COLUMNS = {
+  P: [''], MLX: ['M', 'L', 'XL'], MN: ['Mordjane', 'Nutella'],
+  PZ4: ['L', 'XL', '2xL', '3xL'], PZ3: ['XL', '2L', '3L'], PZ2: ['2L', '3L'],
+};
 
 const labels = Object.keys(T).map((k, i) => ({ key: k, name: name3(T[k]), position: i }));
 
@@ -94,12 +97,13 @@ const zones = ZONES.map((z, i) => ({
   is_active: true,
 }));
 
+const brand = JSON.parse(fs.readFileSync(path.join(here, '..', 'brand.json'), 'utf8'));
 const settings = {
   id: 1,
   shop: SHOP,
-  whatsapp: '213600000000',
-  currency: 'DA',
-  ordering_enabled: true, dine_in_enabled: true, dine_in_auto_approve: false, order_prefix: 'ORD',
+  whatsapp: String(brand.whatsapp || '213600000000'),
+  currency: brand.currency || 'DA',
+  ordering_enabled: true, dine_in_enabled: true, dine_in_auto_approve: false, order_prefix: brand.orderPrefix || 'ORD',
 };
 
 // ---------------- seed.json (mock server) ----------------

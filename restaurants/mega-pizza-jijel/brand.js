@@ -9,16 +9,16 @@
     siteUrl: "https://example.com",
     orderPrefix: "MPJ",
     currency: "DA",
-    phones: ["0600000000","0600000001"],
-    whatsapp: "213600000000",
+    phones: ["0550501810","0795949447"],
+    whatsapp: "213550501810",
     logo: { wide: "img/logo.webp", icon: "favicon.png" },
     colors: {
-      primary: "#8f1d2c", primaryDark: "#64101c", primaryDeep: "#4b0b13", primarySoft: "#a82435",
-      accent: "#f0b400", accentLight: "#ffd23f", orange: "#ee6f2d", orangeDark: "#b8470c",
-      cream: "#fbf6ee", paper: "#fffdf9", ink: "#2a1a17", muted: "#7a6860", line: "#ead9c3"
+      primary: "#ff385c", primaryDark: "#e00b41", primaryDeep: "#222222", primarySoft: "#ff385c",
+      accent: "#222222", accentLight: "#ffffff", orange: "#ff385c", orangeDark: "#e00b41",
+      cream: "#ffffff", paper: "#ffffff", ink: "#222222", muted: "#6a6a6a", line: "#dddddd"
     },
     features: {"delivery":true,"pickup":true,"dineIn":true,"dineInAutoApprove":false},
-    supabase: { url: "https://rkmwwszkispxkddbuqo.supabase.co", key: "sb_publishable_xb2oCAaG0inOxMkFk2BAgQ_gNSLphMN" },
+    supabase: { url: "https://rkmwwszskispxkddbuqo.supabase.co", key: "sb_publishable_xb2oCAaG0inOxMkFk2BAgQ_gNSLphMN" },
     android: { packageBase: "dz.megapizzajijel", app: "dz.megapizzajijel.app", admin: "dz.megapizzajijel.admin", table: "dz.megapizzajijel.table" },
     desktop: { appId: "dz.megapizzajijel.dashboard", productName: "Mega Pizza Jijel Dashboard" }
   };

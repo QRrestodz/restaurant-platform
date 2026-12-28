@@ -97,7 +97,7 @@ public class MainActivity extends Activity {
         FrameLayout root = new FrameLayout(this);
 
         web = new WebView(this);
-        web.setBackgroundColor(Color.parseColor("#fbf6ee"));
+        web.setBackgroundColor(Color.parseColor("#ffffff"));
         root.addView(web, new FrameLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 
@@ -113,7 +113,7 @@ public class MainActivity extends Activity {
         setContentView(root);
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
-            getWindow().setStatusBarColor(Color.parseColor("#8f1d2c"));
+            getWindow().setStatusBarColor(Color.parseColor("#ff385c"));
         }
 
         WebSettings s = web.getSettings();
@@ -556,11 +556,11 @@ public class MainActivity extends Activity {
         String html =
             "<!doctype html><html><head><meta charset='utf-8'>" +
             "<meta name='viewport' content='width=device-width,initial-scale=1'>" +
-            "<style>html,body{margin:0;height:100%;background:#fbf6ee;color:#2a1a17;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}" +
+            "<style>html,body{margin:0;height:100%;background:#ffffff;color:#222222;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}" +
             "body{display:flex;align-items:center;justify-content:center;text-align:center}" +
-            "div{padding:28px;max-width:340px}h1{font-size:21px;margin:0 0 10px;color:#8f1d2c}" +
-            "p{color:#7a6860;font-size:15px;line-height:1.55;margin:0 0 22px}" +
-            "button{background:#8f1d2c;color:#ffd23f;border:0;border-radius:12px;padding:13px 34px;font-size:16px;font-weight:600;font-family:inherit}" +
+            "div{padding:28px;max-width:340px}h1{font-size:21px;margin:0 0 10px;color:#ff385c}" +
+            "p{color:#6a6a6a;font-size:15px;line-height:1.55;margin:0 0 22px}" +
+            "button{background:#ff385c;color:#ffffff;border:0;border-radius:12px;padding:13px 34px;font-size:16px;font-weight:600;font-family:inherit}" +
             "</style></head><body><div>" +
             "<h1>No internet connection</h1>" +
             "<p>Could not reach the Mega Pizza Jijel dashboard.<br>Check your connection and try again.</p>" +

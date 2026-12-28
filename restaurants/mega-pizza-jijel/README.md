@@ -1,11 +1,11 @@
 # Mega Pizza Jijel — first restaurant on our own platform
 
 Clone of `template\` for **Mega Pizza Jijel**, wired to our new Supabase project
-(`rkmwwszkispxkddbuqo`). Created with:
+(`rkmwwszskispxkddbuqo`). Created with:
 
 ```powershell
 pwsh -File scripts\new-restaurant.ps1 -Slug mega-pizza-jijel -Name "Mega Pizza Jijel" `
-  -SupabaseUrl https://rkmwwszkispxkddbuqo.supabase.co `
+  -SupabaseUrl https://rkmwwszskispxkddbuqo.supabase.co `
   -SupabaseKey sb_publishable_xb2oCAaG0inOxMkFk2BAgQ_gNSLphMN `
   -OrderPrefix MPJ
 ```
@@ -15,13 +15,14 @@ pwsh -File scripts\new-restaurant.ps1 -Slug mega-pizza-jijel -Name "Mega Pizza J
 | **Brand** | Mega Pizza Jijel (`brand.json`) |
 | **Taglines** | EN “Hot pizza, made fresh in Jijel” · FR “Pizza chaude, préparée fraîche à Jijel” · AR “بيتزا ساخنة طازجة من جيجل” |
 | **Site URL** | ⚠️ placeholder `https://example.com` — replace with the real hosted URL |
-| **Supabase project** | `https://rkmwwszkispxkddbuqo.supabase.co` (publishable key in `brand.json` → `supabase.key`) |
-| **Phones** | ⚠️ template placeholders `0600000000`, `0600000001` |
-| **WhatsApp** | ⚠️ template placeholder `213600000000` |
+| **Supabase project** | `https://rkmwwszskispxkddbuqo.supabase.co` (publishable key in `brand.json` → `supabase.key`) |
+| **Phones** | `0550 50 18 10`, `0795 94 94 47` (printed menu also lists `0654 79 54 26` — not wired yet) |
+| **WhatsApp** | `213550501810` (`0550 50 18 10`) |
+| **Address** | `RQC7+VX3, Jijel, Algeria` · lat `36.8221375`, lng `5.764921875` (baked in `index.html` + live `restaurant_settings.shop`) |
 | **Order prefix** | `MPJ` → numbers like `MPJ-261226-0001` (set in `brand.json` and in the live database) |
 | **Currency** | `DA` (Arabic UI shows `دج`) |
-| **Colors** | ⚠️ template defaults (`#8f1d2c` primary, `#f0b400` accent) |
-| **Logo / icon** | ⚠️ template placeholders (`img/logo.webp`, `favicon.png`, app icons) |
+| **Design** | Airbnb-inspired design system (see `DESIGN.md` + `design.css`): white canvas, Rausch `#ff385c` primary / `#e00b41` active, ink `#222222`, hairline `#dddddd`, Inter (self-hosted) with Cairo/Amiri for Arabic |
+| **Logo / icon** | Temporary typographic wordmark (`img/logo.webp`, `img/logo-440.webp`) + `MP` icons (`favicon.png`, `apple-touch-icon.png`) in the brand colors — replace with the official logo when supplied |
 | **Android packages** | `dz.megapizzajijel.app` · `dz.megapizzajijel.admin` · `dz.megapizzajijel.table` |
 | **Desktop app** | `Mega Pizza Jijel Dashboard` (`dz.megapizzajijel.dashboard`) |
 
@@ -31,26 +32,38 @@ Done:
 
 - Clone created at `restaurants\mega-pizza-jijel\`; `apply-brand.mjs` is idempotent on it
   (second run changes 0 files).
-- Database: `template\supabase\install.sql` schema + demo seed installed on
-  `rkmwwszkispxkddbuqo`; an admin Auth user exists and is in `public.admins`.
-- Live `restaurant_settings.order_prefix` set to `MPJ`.
+- Database: `template\supabase\install.sql` schema installed on
+  `rkmwwszskispxkddbuqo`; an admin Auth user exists and is in `public.admins`.
+- Real menu loaded from the printed menu photos into `dev\legacy-data.json`, seed rebuilt
+  (`node dev/build-seed.mjs`) and synced to the live database:
+  **140 items, 18 categories, 25 groups, 15 supplements, 3 delivery zones, 68 labels**.
+  Pizza columns `L / XL / 2xL / 3xL` (plus `XL / 2L / 3L` and `2L / 3L` for the multi-flavour
+  pizzas) are supported by `dev/build-seed.mjs`.
+- Live `restaurant_settings`: `order_prefix=MPJ`, `whatsapp=213550501810`, `currency=DA`,
+  ordering + dine-in enabled, auto-approve off, shop = RQC7+VX3 Jijel (lat/lng above).
 - Live smoke test passed through the publishable key: `place_order` created
   `MPJ-261226-0001` (pickup, 300 DA, Pending) and the test order was deleted afterwards.
-- Menu/categories/zones: currently the generic demo menu (93 items) — the placeholder for the
-  real Mega Pizza Jijel menu.
+- **Airbnb-inspired design system applied** (`DESIGN.md`, `design.css`, `brand.json` colors,
+  self-hosted Inter in `fonts/`): customer site, table ordering and admin dashboard render on
+  white canvas with Rausch CTAs, hairlines, pill controls/categories, 14px cards and the single
+  Airbnb shadow tier; Arabic keeps Cairo body + Amiri headings.
+- Temporary brand wordmark + `MP` favicon/apple-touch icons created in Rausch/ink.
 
 Not done yet (needs info / assets):
 
-1. **Real brand assets** — logo (wide, transparent PNG/WebP) + square app icon, brand colors.
-2. **Contact details** — real phone number(s) and WhatsApp number.
-3. **Real menu** — replace the demo menu in `dev\legacy-data.json`, rebuild the seed, then
-   load it into the live database.
-4. **Site URL + hosting** — real public URL; needed before building the APKs and desktop app
-   (their start URLs are baked in at build time) and for table QR codes.
-5. **Close signups** on the Supabase project (Auth → Sign In / Providers → Email → *Allow new
-   users to sign up* → OFF); the admin account is created manually.
-6. **Build the apps** — customer / admin / table APKs + desktop dashboard (none built yet).
-7. Change the temporary admin password (kept in `C:\Users\XPRISTO\.config\opencode\secrets\restaurant-platform.json`).
+1. **Official logo + app icons** — the current wordmark/icons are a temporary typographic
+   design; send the real logo and run `apply-brand.mjs --logo ... --icon ...`.
+2. **Delivery zones** — the 3 zones in `dev\legacy-data.json` (`Zone 1/2/3`, fees 300 / 450 / 600 DA)
+   are placeholders; confirm real names, fees and the third phone `0654 79 54 26`.
+3. **Site URL + hosting** — real public URL (currently `https://example.com`); needed before
+   building the APKs and desktop app (start URLs baked at build time) and for table QR codes.
+4. **Close signups** on the Supabase project (Auth → Sign In / Providers → Email → *Allow new
+   users to sign up* → OFF); the admin account is created manually. The Management API token
+   currently in `supabase.token` was rejected, so do this from the dashboard or issue a new PAT.
+5. **Build the apps** — customer / admin / table APKs + desktop dashboard (none built yet).
+6. Change the temporary admin password (kept in `C:\Users\XPRISTO\.config\opencode\secrets\restaurant-platform.json`).
+7. Optional: the welcome screen shows an "Android app" card before the APKs exist — hide it or
+   ship the APKs once the site URL is live.
 
 ## Updating the brand later
 
@@ -94,6 +107,7 @@ Upload the contents of this folder (root = clone folder) to static hosting. Skip
 | `/table.html?table=N` | `table.html` (phone dine-in via QR or manual table number) |
 | `/admin/` | `admin/index.html` |
 | `/brand.js`, `/brand.css` | generated brand |
+| `/design.css`, `/fonts/`, `/img/`, `/favicon.png`, `/apple-touch-icon.png` | design layer, self-hosted fonts, logo/icons |
 | `/apps/customer-app/customer.apk` + `version.json` | customer APK + updater |
 | `/apps/admin-app/admin.apk` + `version.json` | admin APK + updater |
 | `/apps/table-app/table.apk` + `version.json` | table APK + updater |
