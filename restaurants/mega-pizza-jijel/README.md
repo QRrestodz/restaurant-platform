@@ -98,6 +98,34 @@ The first APK build generates `signing\android.jks` (shared by the 3 apps of thi
 
 ## Deploying the site
 
+### Cloudflare Pages (Git integration — recommended)
+
+The platform repo keeps everything (menu sources, SQL, Android/desktop sources) in GitHub;
+Cloudflare Pages serves only the public website built by `scripts\cloudflare-build.mjs`
+(copies `index.html`, `table.html`, `brand.*`, `design.css`, `admin\`, `fonts\`, `img\`, icons
+and any built APKs into `cloudflare-dist\<slug>\`; excludes `dev\`, `supabase\`,
+`desktop-app\`, `apps\...\src`, `signing\`).
+
+Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git** →
+authorize the Cloudflare Pages GitHub app for `QRrestodz/restaurant-platform` → select it:
+
+| Setting | Value |
+|---|---|
+| Project name | `mega-pizza-jijel` → `https://mega-pizza-jijel.pages.dev` |
+| Production branch | `main` |
+| Framework preset | `None` |
+| Build command | `node scripts/cloudflare-build.mjs` |
+| Build output directory | `cloudflare-dist/mega-pizza-jijel` |
+| Root directory | *(leave empty — repo root)* |
+
+Every push to `main` rebuilds and redeploys automatically. Preview it locally with
+`node scripts\cloudflare-build.mjs` then serve `cloudflare-dist\mega-pizza-jijel`.
+After the first deploy, put the `*.pages.dev` URL into `brand.json` → `siteUrl` and run
+`node scripts/apply-brand.mjs --dir restaurants/mega-pizza-jijel --skip-icons` before building
+the APKs / desktop app.
+
+### Any static host
+
 Upload the contents of this folder (root = clone folder) to static hosting. Skip `dev\`,
 `desktop-app\`, `signing\`, `supabase\` on the host. Expected URLs:
 

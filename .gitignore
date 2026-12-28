@@ -2,6 +2,7 @@
 node_modules/
 dist/
 build/
+cloudflare-dist/
 *.apk.idsig
 
 # signing keys & secrets (keep them backed up somewhere private, never in git)
